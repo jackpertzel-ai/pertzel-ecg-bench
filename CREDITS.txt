@@ -1,0 +1,25 @@
+Credits
+
+The viewer page (PertzelECGBench/viewer_page.h) carries 30 seconds of one public recording, for its replay demo:
+
+  BIDMC PPG and Respiration Dataset v1.0.0, record 02: the ECG (lead II) and the pulse (PPG) waveform,
+  0 to 29.992 seconds, 125 samples a second.
+  https://physionet.org/content/bidmc/1.0.0/    doi:10.13026/C2208R
+  Licence: Open Data Commons Attribution License v1.0.   https://opendatacommons.org/licenses/by/1-0/
+
+  PhysioNet asks that it be cited as:
+    Pimentel, M.A.F. et al. Towards a Robust Estimation of Respiratory Rate from Pulse Oximeters.
+    IEEE Transactions on Biomedical Engineering, 64(8), pp.1914-1923, 2016. doi:10.1109/TBME.2016.2613124
+  and with the standard citation for PhysioNet:
+    Pollard, T., Moody, B. E., Lehman, L., Gow, B., Fernandes, C., Xie, C., Johnson, A., Mark, R. G., & Heldt, T.
+    (2026). PhysioNet as a global platform for biomedical research. Nature Health. doi:10.1038/s44360-026-00096-z
+
+  It is there as an example signal to replay. Nothing in this download says what it means for anyone's health.
+  No data recorded from me is in this download. The pictures include a photo of my own trace on the screen.
+
+The sensor: DFRobot, "Gravity: Analog Heart Rate Monitor Sensor (ECG) for Arduino", SEN0213.
+https://wiki.dfrobot.com/sen0213/   Its maker's note: not a medical device.
+
+The firmware uses the stock Arduino-ESP32 libraries by Espressif Systems.
+
+The code was written with Codex.
